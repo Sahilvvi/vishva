@@ -1,0 +1,7 @@
+/* Cleared to allow index.css and component styles to take precedence */
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
